@@ -1,4 +1,4 @@
-# GRC Portfolio 2026: Decision-Making Under Real Constraints
+# GRC Portfolio: Decision-Making Under Real Constraints
 
 A practical portfolio of Governance, Risk, and Compliance projects that demonstrate **judgment, not memorization**. These projects mirror how security decisions are actually made inside organizations.
 
